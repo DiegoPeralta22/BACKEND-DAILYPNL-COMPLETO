@@ -9,6 +9,11 @@
     "@sap/cds": "9",
     "@sap/cds-dk": "9",
     "@sap/xssec": "^4.0.0",
+    "@ui5/webcomponents": "^2.17.0",
+    "@ui5/webcomponents-fiori": "^2.16.2",
+    "@ui5/webcomponents-icons": "^2.16.2",
+    "@ui5/webcomponents-react": "^2.16.0",
+    "axios": "^1.13.2",
     "cors": "2.8.5",
     "express": "4",
     "mongoose": "8.6.2"

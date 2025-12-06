@@ -1,4 +1,4 @@
-// src/api/controllers/sec-gruposet-controller.js
+
 const cds = require('@sap/cds');
 const { crudDailyPnl } = require('../services/dailypnl-service');
 
